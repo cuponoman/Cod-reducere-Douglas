@@ -33,4 +33,4 @@ Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.
 
 Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/douglas](https://cuponoman.ro/magazin/douglas)...
+Cuvinte cheie: voucher, cupon, cod promotional, [cod reducere Douglas](https://cuponoman.ro/magazin/douglas) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
